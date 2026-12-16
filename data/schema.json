@@ -1,0 +1,118 @@
+{
+  "repo": "nature-journals-bibliography-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "nature_journals_bibliography_dataset.parquet",
+      "rows": 694541,
+      "bytes": 36628991,
+      "columns": [
+        {
+          "column": "publication_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publication_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "journal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "series",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "authors",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "doi",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "article_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "volume",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "issue",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pages",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "abstract",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "系列",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "期刊",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ISSN",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Crossref论文数",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "已收录",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "完成",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "文件夹",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "找到",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
